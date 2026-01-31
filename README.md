@@ -7,6 +7,7 @@ This project demonstrates a multi-agent orchestration framework built with **Lan
 The system is modeled as a StateGraph where input is processed, routed to specific models (or both in parallel), and the results are aggregated back to the user.
 
 ![LangGraph Visualization](https://drive.google.com/uc?export=view&id=1bbCh0hADw99W1ldmOnsgUXjbKd8Icn82)
+
 *Figure 1: Generated graph structure showing the flow between input, LLM inference, and response printing.*
 
 ## Key Features
